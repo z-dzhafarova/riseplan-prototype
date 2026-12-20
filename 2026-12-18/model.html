@@ -150,12 +150,7 @@ dialog .diagram:has(img){max-height:82vh}
 <h3 id="switch">1.1. Настройка компании</h3>
 <p>Использовать флаг «Rise Plan», предусмотренный при переносе d360v3 в Cloud (<a href="https://kampus.atlassian.net/jira/browse/CLOUD-19068" target="_blank" rel="noopener noreferrer" title="CLOUD-19068 · Перенос d360v3 в Cloud">CLOUD-19068</a>). Его настраивает администратор платформы для каждой компании на вкладке «Опросы 360» в глобальной админке. По умолчанию флаг выключен.</p>
 <h3 id="rights">1.2. Полномочия и группы</h3>
-<p>Полномочия Rise Plan нужны только компаниям, которые используют этот раздел и методологию. Сейчас это только компания с <code>company_id = 29463</code>. Поэтому предлагаем ограничить их показ в настройках ролей.</p>
-<ul>
-<li><b>Основной вариант</b> — показывать полномочия только компаниям, у которых включён <a href="#switch">флаг Rise Plan</a>.</li>
-<li><b>Альтернативный вариант</b> — показывать полномочия только компании с <code>company_id = 29463</code>.</li>
-</ul>
-<p>Окончательный вариант нужно выбрать вместе с разработчиком.</p>
+<p>В настройках ролей показывать полномочия Rise Plan только при включённом <a href="#switch">флаге Rise Plan у компании</a>.</p>
 <p>Использовать существующую группу «Видимость разделов» (<code>PERMISSION_GROUP_VISIBILITY_OF_SECTIONS</code>). В <code>permission_group</code> добавить группу «Rise Plan» с ключом <code>PERMISSION_GROUP_RISE_PLAN</code>.</p>
 <p>Для новой группы добавить в <code>LocalePositive</code> ключ локализации <code>permission.group.rise_plan</code>. Название в русской и английской версиях — «Rise Plan».</p>
 <p>Добавить в <code>permissions</code> четыре полномочия. Для каждого указать группу в <code>group_id</code>.</p>
